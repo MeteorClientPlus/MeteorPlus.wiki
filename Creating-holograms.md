@@ -1,5 +1,5 @@
 1. Enable holograms module
-2. Goto to minecraft\meteor-client\holograms\{server} folder
+2. Goto to minecraft\meteor-client\holograms\\{server} folder
 3. Example hologram:
 ```json
 {
