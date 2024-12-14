@@ -7,7 +7,7 @@
   "y": {hologram cordinate y},
   "z": {hologram cordinate z},
   "text": "Durablitity",
-  "world": "{not used value}",
+  "world": "{server_ip}",
   "dimension": "Overworld",
   "color": {
     "r": 255,
